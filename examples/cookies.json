@@ -1,0 +1,85 @@
+{
+  "title": "The cookie thief",
+  "premise": "What if every time you lied, your shadow told the truth?",
+  "setting": "kitchen",
+  "shots": [
+    {
+      "seconds": 3.1,
+      "focus": "duo",
+      "action": "peek",
+      "prop": "cookies",
+      "caption": "What if every time you lied, your shadow told the truth?",
+      "sound": "none",
+      "voice": "01.wav",
+      "stage": "sneak"
+    },
+    {
+      "seconds": 1.5,
+      "focus": "grownup",
+      "action": "point",
+      "prop": "empty",
+      "caption": "Who ate my cookies?",
+      "sound": "none",
+      "voice": "02.wav",
+      "stage": "confront"
+    },
+    {
+      "seconds": 1.2,
+      "focus": "kid",
+      "action": "shake",
+      "prop": "none",
+      "caption": "Not me!",
+      "sound": "none",
+      "voice": "03.wav",
+      "stage": "deny"
+    },
+    {
+      "focus": "duo",
+      "action": "gasp",
+      "prop": "none",
+      "caption": "Huh?!",
+      "sound": "skid",
+      "seconds": 1.5,
+      "stage": "rise"
+    },
+    {
+      "seconds": 1.6,
+      "focus": "shadow",
+      "action": "point",
+      "prop": "cookies",
+      "caption": "He ate six.",
+      "sound": "none",
+      "voice": "04.wav",
+      "stage": "count"
+    },
+    {
+      "seconds": 1.5,
+      "focus": "kid",
+      "action": "talk",
+      "prop": "cookies",
+      "caption": "I only ate one!",
+      "sound": "none",
+      "voice": "05.wav",
+      "stage": "plead"
+    },
+    {
+      "seconds": 1.5,
+      "focus": "shadow",
+      "action": "talk",
+      "prop": "none",
+      "caption": "And the plate.",
+      "sound": "none",
+      "voice": "06.wav",
+      "stage": "aside"
+    },
+    {
+      "seconds": 3.1,
+      "focus": "prop",
+      "action": "gasp",
+      "prop": "plate",
+      "caption": "CRUNCH!",
+      "sound": "none",
+      "stage": "bite"
+    }
+  ]
+}

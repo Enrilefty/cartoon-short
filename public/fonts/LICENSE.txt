@@ -1,0 +1,9 @@
+Both fonts are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+They may be bundled, embedded and used commercially. They may not be sold on their own.
+
+LondrinaSolid.woff2  Londrina Solid Black
+  Copyright 2011 The Londrina Solid Authors (https://github.com/marcelommp/Londrina-Typeface),
+  with Reserved Font Name "Londrina Solid"
+
+Grandstander.woff2   Grandstander, variable weight
+  Copyright 2020 The Grandstander Project Authors (https://github.com/Etcetera-Type-Co/Grandstander)

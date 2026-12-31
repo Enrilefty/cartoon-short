@@ -1,0 +1,23 @@
+{
+  "name": "cartoon-short",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "poster": "node scripts/poster.mjs",
+    "captions": "node scripts/captions.mjs",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/captions": "4.0.551",
+    "@remotion/media": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  }
+}

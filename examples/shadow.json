@@ -1,0 +1,71 @@
+{
+  "title": "The cookie thief",
+  "premise": "What if every time you lied, your shadow told the truth?",
+  "setting": "kitchen",
+  "shots": [
+    {
+      "seconds": 3.4,
+      "focus": "duo",
+      "action": "peek",
+      "prop": "cookies",
+      "caption": "What if every time you lied, your shadow told the truth?",
+      "sound": "pop",
+      "voice": "01.wav"
+    },
+    {
+      "seconds": 2.1,
+      "focus": "grownup",
+      "action": "point",
+      "prop": "empty",
+      "caption": "Who ate my cookies?",
+      "sound": "none",
+      "voice": "02.wav"
+    },
+    {
+      "seconds": 1.5,
+      "focus": "kid",
+      "action": "shake",
+      "prop": "none",
+      "caption": "Not me!",
+      "sound": "skid",
+      "voice": "03.wav"
+    },
+    {
+      "seconds": 2.2,
+      "focus": "shadow",
+      "action": "point",
+      "prop": "cookies",
+      "caption": "He ate six.",
+      "sound": "pop",
+      "voice": "04.wav",
+      "accent": "6!"
+    },
+    {
+      "seconds": 2.2,
+      "focus": "kid",
+      "action": "talk",
+      "prop": "none",
+      "caption": "I only ate one!",
+      "sound": "none",
+      "voice": "05.wav"
+    },
+    {
+      "seconds": 1.7,
+      "focus": "shadow",
+      "action": "talk",
+      "prop": "plate",
+      "caption": "And the plate.",
+      "sound": "none",
+      "voice": "06.wav"
+    },
+    {
+      "seconds": 1.9,
+      "focus": "prop",
+      "action": "gasp",
+      "prop": "plate",
+      "caption": "Busted.",
+      "sound": "slam",
+      "accent": "CRUNCH!"
+    }
+  ]
+}

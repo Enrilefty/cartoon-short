@@ -1,0 +1,14 @@
+import {spawnSync} from "node:child_process";
+import {mkdirSync,existsSync} from "node:fs";
+import {resolve} from "node:path";
+import {root} from "./story.mjs";
+mkdirSync(resolve(root,"out"),{recursive:true});
+const output=resolve(root,"out","poster.png");
+if(existsSync(output))throw Error("Move out/poster.png before creating a new poster.");
+const cli=resolve(root,"node_modules/@remotion/cli/remotion-cli.js");
+const flags=["still","src/cover.tsx","Poster",output,"--log=warn","--timeout=120000"];
+if(process.env.CARTOON_BROWSER)flags.push("--browser-executable="+process.env.CARTOON_BROWSER);
+const result=spawnSync(process.execPath,[cli,...flags],{cwd:root,stdio:"inherit"});
+if(result.error)throw result.error;
+if(result.status!==0||!existsSync(output))throw Error("Poster render failed.");
+console.log("Saved out/poster.png");
