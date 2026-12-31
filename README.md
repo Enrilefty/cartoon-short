@@ -1,41 +1,42 @@
 # Cartoon Short
 
-**Just One Little Light** is a 15-second film about a vampire with a talkative shadow. This download includes the editable story, the illustrated cast and set, the sound effects, seven dialogue tracks and the local Remotion renderer.
+An agent skill for making short cartoons with Codex or Claude Code. Give the agent a premise and use the included characters, sets, and Remotion renderer to build a short and export it as an MP4.
 
-[Watch the 15-second demo](https://github.com/Enrilefty/cartoon-short/releases/download/v0.1.0/just-one-little-light.mp4) · [Download the skill ZIP](https://github.com/Enrilefty/cartoon-short/releases/download/v0.1.0/cartoon-short.zip)
+**[15-second demo (MP4)](https://github.com/Enrilefty/cartoon-short/releases/download/v0.1.0/just-one-little-light.mp4)** · **[Download the skill](https://github.com/Enrilefty/cartoon-short/releases/download/v0.1.0/cartoon-short.zip)** · [Read SKILL.md](SKILL.md)
 
-[![Just One Little Light cover. A vampire holds a glowing bunny lamp beside his shadow.](media/just-one-little-light.webp)](https://github.com/Enrilefty/cartoon-short/releases/download/v0.1.0/just-one-little-light.mp4)
+<a href="https://github.com/Enrilefty/cartoon-short/releases/download/v0.1.0/just-one-little-light.mp4"><img src="media/just-one-little-light.webp" width="220" alt="A vampire and his shadow in Just One Little Light. Select to download the demo."></a>
 
-## Play the example
+*Just One Little Light* is the sample story. A little vampire says he’s fearless. His shadow knows how many night-lights he has.
 
-Use Node.js 22.22.0 or later. Open a terminal in the extracted cartoon-short directory.
+## Run the demo
+
+Download and extract the skill ZIP, or clone this repo. In the `cartoon-short` folder, use Node.js **22.22.0 or newer**:
 
 ```sh
 npm ci
 npm run check
 npm run render
-npm run captions
-npm run poster
 ```
 
-Open `out/cartoon.mp4`. The last two commands write `out/cartoon.srt` and `out/poster.png`. The poster artwork and its lettering are specific to this film. Render targets refuse to overwrite earlier files. For a different take, add `-- --out out/take2.mp4` to the render and captions commands. Captions uses the same stem and writes an SRT.
+Open `out/cartoon.mp4`. The first run can download npm dependencies and a browser. Rendering the demo uses local assets and needs no API key. To use an existing Chrome installation, set `CARTOON_BROWSER` to the full path to its executable.
 
-The first install can require internet access for npm packages and the local browser. To use an existing Chrome executable, set the environment variable `CARTOON_BROWSER` to its full path. The renderer uses local assets and requires no generation account or API key.
+## Make your own short
 
-## Direct your own short
+Open the project in Codex or Claude Code and give it a brief like this:
 
-Use the complete folder in a project skill directory or point a coding agent to `SKILL.md`. Give the agent one original premise and a duration. Ask it to save a new story file and render a local MP4. The sample art, acting, lip keys and mix were made for this particular joke. New settings and performances take illustration and animation work.
+> Read SKILL.md and make a 12-second cartoon about a gift that refuses to be opened. Use the bundled street set, save the story separately, and render a local MP4.
 
-- For a new story in the castle, see `story.json` and the castle section of `SKILL.md`. Reuse individual performances where they fit. Supply new voices, re-time the mouth keys, and remove the example sound track if the timing changes.
-- For a different setting, use the kitchen, street or space format. Earlier examples are preserved at `examples/cookies.json` and `examples/shadow.json`.
-- To draw another performance, start in `src/nocturne/castle.ts`. Keep the stage name and validation rules in sync. The actor, room and light designs live alongside it.
-- Read `PRODUCTION.md` for the shot plan and audio credits. The original voices are included as audio stems. The voice synthesis environment is separate.
+The skill walks the agent through writing the shots, validating `story.json`, and rendering. The included sets are the castle, kitchen, street, and space. You can build a different story with the bundled props and poses. New character designs or performances need new art or animation code, and new spoken lines need matching audio.
 
-```sh
-npm run check -- --story examples/cookies.json
-npm run render -- --story examples/cookies.json --out out/cookies.mp4
-```
+| File | What you’ll find |
+| --- | --- |
+| [`SKILL.md`](SKILL.md) | Instructions for writing, staging, and checking a short |
+| [`story.json`](story.json) | Editable vampire demo, including dialogue timing and shot data |
+| [`examples/`](examples/) | Alternative stories using the standard renderer |
+| [`PRODUCTION.md`](PRODUCTION.md) | The demo’s shot plan, audio credits, and animation file map |
+
+For the vampire demo, `npm run captions` exports `out/cartoon.srt` and `npm run poster` exports `out/poster.png`. For a separate render, use `npm run render -- --out out/take2.mp4`. The renderer preserves existing output files. The [release](https://github.com/Enrilefty/cartoon-short/releases/tag/v0.1.0) also has the finished MP4.
 
 ## Credits
 
-Cartoon Short by Enri Oseguera. The package uses Remotion and the bundled fonts under their own terms. See [Remotion licensing](https://www.remotion.dev/docs/license) and the [font notices and licenses](public/fonts/). The dialogue was synthesized locally with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M). No music is included. Rendering a file leaves it on your computer.
+Cartoon Short by Enri Oseguera. Built with [Remotion](https://www.remotion.dev/docs/license). The dialogue was synthesized locally with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M). Bundled typefaces include their [license notices](public/fonts/).
